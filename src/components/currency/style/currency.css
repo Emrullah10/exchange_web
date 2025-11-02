@@ -1,0 +1,54 @@
+.currency-div {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-top: 50px;
+  width: 500px;
+  border-color: black;
+  border-style: solid;
+  border-width: 1px;
+  height: 300px;
+  background-color: white;
+  flex-direction: column;
+}
+
+.amount {
+  width: 100px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.result {
+  width: 100px;
+  height: 40px;
+}
+.from-currency {
+  margin-right: 10px;
+  height: 30px;
+}
+
+.to-currency {
+  margin-right: 10px;
+  height: 30px;
+}
+
+.title {
+  background-color: black;
+  color: white;
+  width: 100%;
+  text-align: center;
+  padding: 5px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.convert-button {
+  width: 100px;
+  height: 40px;
+  margin-top: 10px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
